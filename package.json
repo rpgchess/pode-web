@@ -1,14 +1,24 @@
 {
   "main": "./server.ps1",
-  "name": "first-app",
+  "name": "pode-web",
+  "version": "1.0.0",
   "license": "MIT",
+  "author": "Claudio Almeida Martins",
+  "description": "Servidor web PowerShell usando o framework Pode",
+  "keywords": [
+    "powershell",
+    "pode",
+    "web-server",
+    "rest-api"
+  ],
   "scripts": {
     "install": "yarn install --force --ignore-scripts --modules-folder pode_modules",
     "test": "invoke-pester ./tests/*.ps1",
     "build": "psake",
-    "start": "./server.ps1"
+    "start": "pwsh ./server.ps1",
+    "dev": "pwsh ./server.ps1"
   },
-  "version": "1.0.0",
-  "author": "Claudio Almeida Martins",
-  "description": ""
+  "engines": {
+    "node": ">=14.0.0"
+  }
 }
